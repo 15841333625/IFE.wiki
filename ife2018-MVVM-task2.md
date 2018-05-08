@@ -8,4 +8,4 @@
 
 ## 使用 npm 初始化生成 package.json 文件
    这里使用的是国内的淘宝镜像 cnpm
-
+   ![init](images/2_1.png)
