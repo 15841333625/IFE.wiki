@@ -97,7 +97,8 @@ $ cnpm install --save-dev babel-loader babel-core
 `<br/>
 `
 $ cnpm install babel-preset-env --save-dev
-`
+`<br/>
+**注意**: 因为 npm 2.x 下载依赖的关系，在使用 npm 2.x 运行 Babel 6.x 的项目时，可能会引起性能问题。
 ## 使用San写一个helloworld
 ### 使用npm安装San
 命令行中输入<br/>
